@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+
+	<Technologies>
+		<!-- Classical Gate -->
+		<Row>
+			<Type>TECH_GATE_CLASSICAL</Type>
+			<Cost>1000</Cost>
+			<Description>TXT_KEY_TECH_GATE_CLASSICAL</Description>
+			<Civilopedia>TXT_KEY_TECH_GATE_CLASSICAL_PEDIA</Civilopedia>
+			<Help>TXT_KEY_TECH_GATE_CLASSICAL_HELP</Help>
+			<Quote>TXT_KEY_TECH_GATE_CLASSICAL_QUOTE</Quote>
+			<Era>ERA_ANCIENT</Era>
+			<Trade>false</Trade>
+			<GridX>2</GridX>
+			<GridY>5</GridY>
+			<PortraitIndex>16</PortraitIndex>
+			<IconAtlas>TECH_ATLAS_1</IconAtlas>
+			<AudioIntro/>
+			<AudioIntroHeader/>
+		</Row>
+
+		<!-- Medieval Gate -->
+		<Row>
+			<Type>TECH_GATE_MEDIEVAL</Type>
+			<Cost>2000</Cost>
+			<Description>TXT_KEY_TECH_GATE_MEDIEVAL</Description>
+			<Civilopedia>TXT_KEY_TECH_GATE_MEDIEVAL_PEDIA</Civilopedia>
+			<Help>TXT_KEY_TECH_GATE_MEDIEVAL_HELP</Help>
+			<Quote>TXT_KEY_TECH_GATE_MEDIEVAL_QUOTE</Quote>
+			<Era>ERA_CLASSICAL</Era>
+			<Trade>false</Trade>
+			<GridX>4</GridX>
+			<GridY>5</GridY>
+			<PortraitIndex>16</PortraitIndex>
+			<IconAtlas>TECH_ATLAS_1</IconAtlas>
+			<AudioIntro/>
+			<AudioIntroHeader/>
+		</Row>
+
+		<!-- Renaissance Gate -->
+		<Row>
+			<Type>TECH_GATE_RENAISSANCE</Type>
+			<Cost>3000</Cost>
+			<Description>TXT_KEY_TECH_GATE_RENAISSANCE</Description>
+			<Civilopedia>TXT_KEY_TECH_GATE_RENAISSANCE_PEDIA</Civilopedia>
+			<Help>TXT_KEY_TECH_GATE_RENAISSANCE_HELP</Help>
+			<Quote>TXT_KEY_TECH_GATE_RENAISSANCE_QUOTE</Quote>
+			<Era>ERA_MEDIEVAL</Era>
+			<Trade>false</Trade>
+			<GridX>6</GridX>
+			<GridY>4</GridY>
+			<PortraitIndex>16</PortraitIndex>
+			<IconAtlas>TECH_ATLAS_1</IconAtlas>
+			<AudioIntro/>
+			<AudioIntroHeader/>
+		</Row>
+
+		<!-- Industrial Gate -->
+		<Row>
+			<Type>TECH_GATE_INDUSTRIAL</Type>
+			<Cost>8000</Cost>
+			<Description>TXT_KEY_TECH_GATE_INDUSTRIAL</Description>
+			<Civilopedia>TXT_KEY_TECH_GATE_INDUSTRIAL_PEDIA</Civilopedia>
+			<Help>TXT_KEY_TECH_GATE_INDUSTRIAL_HELP</Help>
+			<Quote>TXT_KEY_TECH_GATE_INDUSTRIAL_QUOTE</Quote>
+			<Era>ERA_RENAISSANCE</Era>
+			<Trade>false</Trade>
+			<GridX>8</GridX>
+			<GridY>0</GridY>
+			<PortraitIndex>16</PortraitIndex>
+			<IconAtlas>TECH_ATLAS_1</IconAtlas>
+			<AudioIntro/>
+			<AudioIntroHeader/>
+		</Row>
+
+		<!-- Modern Gate -->
+		<Row>
+			<Type>TECH_GATE_MODERN</Type>
+			<Cost>25000</Cost>
+			<Description>TXT_KEY_TECH_GATE_MODERN</Description>
+			<Civilopedia>TXT_KEY_TECH_GATE_MODERN_PEDIA</Civilopedia>
+			<Help>TXT_KEY_TECH_GATE_MODERN_HELP</Help>
+			<Quote>TXT_KEY_TECH_GATE_MODERN_QUOTE</Quote>
+			<Era>ERA_INDUSTRIAL</Era>
+			<Trade>false</Trade>
+			<GridX>10</GridX>
+			<GridY>0</GridY>
+			<PortraitIndex>16</PortraitIndex>
+			<IconAtlas>TECH_ATLAS_1</IconAtlas>
+			<AudioIntro/>
+			<AudioIntroHeader/>
+		</Row>
+
+		<!-- Atomic Gate -->
+		<Row>
+			<Type>TECH_GATE_ATOMIC</Type>
+			<Cost>30000</Cost>
+			<Description>TXT_KEY_TECH_GATE_ATOMIC</Description>
+			<Civilopedia>TXT_KEY_TECH_GATE_ATOMIC_PEDIA</Civilopedia>
+			<Help>TXT_KEY_TECH_GATE_ATOMIC_HELP</Help>
+			<Quote>TXT_KEY_TECH_GATE_ATOMIC_QUOTE</Quote>
+			<Era>ERA_MODERN</Era>
+			<Trade>false</Trade>
+			<GridX>12</GridX>
+			<GridY>0</GridY>
+			<PortraitIndex>16</PortraitIndex>
+			<IconAtlas>TECH_ATLAS_1</IconAtlas>
+			<AudioIntro/>
+			<AudioIntroHeader/>
+		</Row>
+
+		<!-- Information Gate -->
+		<Row>
+			<Type>TECH_GATE_INFORMATION</Type>
+			<Cost>65000</Cost>
+			<Description>TXT_KEY_TECH_GATE_INFORMATION</Description>
+			<Civilopedia>TXT_KEY_TECH_GATE_INFORMATION_PEDIA</Civilopedia>
+			<Help>TXT_KEY_TECH_GATE_INFORMATION_HELP</Help>
+			<Quote>TXT_KEY_TECH_GATE_INFORMATION_QUOTE</Quote>
+			<Era>ERA_FUTURE</Era>
+			<Trade>false</Trade>
+			<GridX>14</GridX>
+			<GridY>0</GridY>
+			<PortraitIndex>16</PortraitIndex>
+			<IconAtlas>TECH_ATLAS_1</IconAtlas>
+			<AudioIntro/>
+			<AudioIntroHeader/>
+		</Row>
+	</Technologies>
+
+	<Technology_PrereqTechs>
+		<!-- Gateway requires end of Ancient era -->
+		<Row>
+			<TechType>TECH_GATE_CLASSICAL</TechType>
+			<PrereqTech>TECH_SAILING</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_CLASSICAL</TechType>
+			<PrereqTech>TECH_CALENDAR</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_CLASSICAL</TechType>
+			<PrereqTech>TECH_WRITING</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_CLASSICAL</TechType>
+			<PrereqTech>TECH_TRAPPING</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_CLASSICAL</TechType>
+			<PrereqTech>TECH_THE_WHEEL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_CLASSICAL</TechType>
+			<PrereqTech>TECH_MASONRY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_CLASSICAL</TechType>
+			<PrereqTech>TECH_BRONZE_WORKING</PrereqTech>
+		</Row>
+
+		<!-- First Classical era techs require Gateway -->
+		<Row>
+			<TechType>TECH_OPTICS</TechType>
+			<PrereqTech>TECH_GATE_CLASSICAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_HORSEBACK_RIDING</TechType>
+			<PrereqTech>TECH_GATE_CLASSICAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_MATHEMATICS</TechType>
+			<PrereqTech>TECH_GATE_CLASSICAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_CONSTRUCTION</TechType>
+			<PrereqTech>TECH_GATE_CLASSICAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_PHILOSOPHY</TechType>
+			<PrereqTech>TECH_GATE_CLASSICAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_DRAMA</TechType>
+			<PrereqTech>TECH_GATE_CLASSICAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_IRON_WORKING</TechType>
+			<PrereqTech>TECH_GATE_CLASSICAL</PrereqTech>
+		</Row>
+
+		<!-- Medieval Gate Prerequisites -->
+		<Row>
+			<TechType>TECH_GATE_MEDIEVAL</TechType>
+			<PrereqTech>TECH_PHILOSOPHY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_MEDIEVAL</TechType>
+			<PrereqTech>TECH_DRAMA</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_MEDIEVAL</TechType>
+			<PrereqTech>TECH_CURRENCY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_MEDIEVAL</TechType>
+			<PrereqTech>TECH_ENGINEERING</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_MEDIEVAL</TechType>
+			<PrereqTech>TECH_IRON_WORKING</PrereqTech>
+		</Row>
+
+		<!-- Medieval era techs require Medieval Gate -->
+		<Row>
+			<TechType>TECH_THEOLOGY</TechType>
+			<PrereqTech>TECH_GATE_MEDIEVAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_CIVIL_SERVICE</TechType>
+			<PrereqTech>TECH_GATE_MEDIEVAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GUILDS</TechType>
+			<PrereqTech>TECH_GATE_MEDIEVAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_METAL_CASTING</TechType>
+			<PrereqTech>TECH_GATE_MEDIEVAL</PrereqTech>
+		</Row>
+
+		<!-- Renaissance Gate Prerequisites -->
+		<Row>
+			<TechType>TECH_GATE_RENAISSANCE</TechType>
+			<PrereqTech>TECH_COMPASS</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_RENAISSANCE</TechType>
+			<PrereqTech>TECH_EDUCATION</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_RENAISSANCE</TechType>
+			<PrereqTech>TECH_CHIVALRY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_RENAISSANCE</TechType>
+			<PrereqTech>TECH_MACHINERY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_RENAISSANCE</TechType>
+			<PrereqTech>TECH_PHYSICS</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_RENAISSANCE</TechType>
+			<PrereqTech>TECH_STEEL</PrereqTech>
+		</Row>
+
+		<!-- Renaissance era techs require Renaissance Gate -->
+		<Row>
+			<TechType>TECH_ASTRONOMY</TechType>
+			<PrereqTech>TECH_GATE_RENAISSANCE</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_ACOUSTICS</TechType>
+			<PrereqTech>TECH_GATE_RENAISSANCE</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_BANKING</TechType>
+			<PrereqTech>TECH_GATE_RENAISSANCE</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_PRINTING_PRESS</TechType>
+			<PrereqTech>TECH_GATE_RENAISSANCE</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GUNPOWDER</TechType>
+			<PrereqTech>TECH_GATE_RENAISSANCE</PrereqTech>
+		</Row>
+
+		<!-- Industrial Gate Prerequisites -->
+		<Row>
+			<TechType>TECH_GATE_INDUSTRIAL</TechType>
+			<PrereqTech>TECH_NAVIGATION</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_INDUSTRIAL</TechType>
+			<PrereqTech>TECH_ARCHITECTURE</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_INDUSTRIAL</TechType>
+			<PrereqTech>TECH_ECONOMICS</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_INDUSTRIAL</TechType>
+			<PrereqTech>TECH_METALLURGY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_INDUSTRIAL</TechType>
+			<PrereqTech>TECH_CHEMISTRY</PrereqTech>
+		</Row>
+
+		<!-- Industrial era techs require Industrial Gate -->
+		<Row>
+			<TechType>TECH_ARCHAEOLOGY</TechType>
+			<PrereqTech>TECH_GATE_INDUSTRIAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_SCIENTIFIC_THEORY</TechType>
+			<PrereqTech>TECH_GATE_INDUSTRIAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_INDUSTRIALIZATION</TechType>
+			<PrereqTech>TECH_GATE_INDUSTRIAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_RIFLING</TechType>
+			<PrereqTech>TECH_GATE_INDUSTRIAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_MILITARY_SCIENCE</TechType>
+			<PrereqTech>TECH_GATE_INDUSTRIAL</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_FERTILIZER</TechType>
+			<PrereqTech>TECH_GATE_INDUSTRIAL</PrereqTech>
+		</Row>
+
+		<!-- Modern Gate Prerequisites -->
+		<Row>
+			<TechType>TECH_GATE_MODERN</TechType>
+			<PrereqTech>TECH_BIOLOGY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_MODERN</TechType>
+			<PrereqTech>TECH_ELECTRICITY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_MODERN</TechType>
+			<PrereqTech>TECH_STEAM_POWER</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_MODERN</TechType>
+			<PrereqTech>TECH_DYNAMITE</PrereqTech>
+		</Row>
+
+		<!-- Modern era techs require Modern Gate -->
+		<Row>
+			<TechType>TECH_REFRIGERATION</TechType>
+			<PrereqTech>TECH_GATE_MODERN</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_RADIO</TechType>
+			<PrereqTech>TECH_GATE_MODERN</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_REPLACEABLE_PARTS</TechType>
+			<PrereqTech>TECH_GATE_MODERN</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_FLIGHT</TechType>
+			<PrereqTech>TECH_GATE_MODERN</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_RAILROAD</TechType>
+			<PrereqTech>TECH_GATE_MODERN</PrereqTech>
+		</Row>
+
+		<!-- Atomic Gate Prerequisites -->
+		<Row>
+			<TechType>TECH_GATE_ATOMIC</TechType>
+			<PrereqTech>TECH_PLASTICS</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_ATOMIC</TechType>
+			<PrereqTech>TECH_ELECTRONICS</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_ATOMIC</TechType>
+			<PrereqTech>TECH_BALLISTICS</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_ATOMIC</TechType>
+			<PrereqTech>TECH_COMBUSTION</PrereqTech>
+		</Row>
+
+		<!-- Atomic era techs require Atomic Gate -->
+		<Row>
+			<TechType>TECH_PENICILIN</TechType>
+			<PrereqTech>TECH_GATE_ATOMIC</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_ATOMIC_THEORY</TechType>
+			<PrereqTech>TECH_GATE_ATOMIC</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_RADAR</TechType>
+			<PrereqTech>TECH_GATE_ATOMIC</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_COMBINED_ARMS</TechType>
+			<PrereqTech>TECH_GATE_ATOMIC</PrereqTech>
+		</Row>
+
+		<!-- Information Gate Prerequisites -->
+		<Row>
+			<TechType>TECH_GATE_INFORMATION</TechType>
+			<PrereqTech>TECH_ECOLOGY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_INFORMATION</TechType>
+			<PrereqTech>TECH_NUCLEAR_FISSION</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_INFORMATION</TechType>
+			<PrereqTech>TECH_ROCKETRY</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_GATE_INFORMATION</TechType>
+			<PrereqTech>TECH_COMPUTERS</PrereqTech>
+		</Row>
+
+		<!-- Information era techs require Information Gate -->
+		<Row>
+			<TechType>TECH_TELECOM</TechType>
+			<PrereqTech>TECH_GATE_INFORMATION</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_MOBILE_TACTICS</TechType>
+			<PrereqTech>TECH_GATE_INFORMATION</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_ADVANCED_BALLISTICS</TechType>
+			<PrereqTech>TECH_GATE_INFORMATION</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_SATELLITES</TechType>
+			<PrereqTech>TECH_GATE_INFORMATION</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_ROBOTICS</TechType>
+			<PrereqTech>TECH_GATE_INFORMATION</PrereqTech>
+		</Row>
+		<Row>
+			<TechType>TECH_LASERS</TechType>
+			<PrereqTech>TECH_GATE_INFORMATION</PrereqTech>
+		</Row>
+	</Technology_PrereqTechs>
+
+	<Language_en_US>
+		<!-- Classical Gate -->
+		<Row Tag="TXT_KEY_TECH_GATE_CLASSICAL">
+			<Text>Gateway to Classical Era</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_CLASSICAL_HELP">
+			<Text>Unlocked by witnessing warfare. Your civilization must experience the reality of conflict before advancing to the Classical era.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_CLASSICAL_PEDIA">
+			<Text>The Gateway to Classical Era represents your civilization's awakening to the harsh realities of conflict. Only through witnessing war can your people understand the need for more advanced military technology and organization.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_CLASSICAL_QUOTE">
+			<Text>[NEWLINE][TAB]"War is the father of all things."[NEWLINE][TAB][TAB] - Heraclitus[NEWLINE]</Text>
+		</Row>
+
+		<!-- Medieval Gate -->
+		<Row Tag="TXT_KEY_TECH_GATE_MEDIEVAL">
+			<Text>Gateway to Medieval Era</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_MEDIEVAL_HELP">
+			<Text>Unlocked by witnessing city conquest. Your civilization must see the fall of cities to understand the importance of fortifications and siege warfare.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_MEDIEVAL_PEDIA">
+			<Text>The Gateway to Medieval Era opens when your civilization witnesses the conquest of cities. The trauma and lessons learned from seeing cities fall drives the development of castle fortifications, siege engines, and more sophisticated military tactics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_MEDIEVAL_QUOTE">
+			<Text>[NEWLINE][TAB]"The art of war teaches us to rely not on the likelihood of the enemy's not coming, but on our own readiness to receive him."[NEWLINE][TAB][TAB] - Sun Tzu[NEWLINE]</Text>
+		</Row>
+
+		<!-- Renaissance Gate -->
+		<Row Tag="TXT_KEY_TECH_GATE_RENAISSANCE">
+			<Text>Gateway to Renaissance Era</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_RENAISSANCE_HELP">
+			<Text>Unlocked by witnessing mounted cavalry warfare OR religious warfare between different faiths. Your civilization must experience either the shock of mounted charges or the fervor of religious conflict.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_RENAISSANCE_PEDIA">
+			<Text>The Gateway to Renaissance Era requires exposure to either the devastating impact of mounted cavalry or the intense passion of religious warfare. These experiences drive your civilization to seek new forms of knowledge, military innovation, and philosophical understanding.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_RENAISSANCE_QUOTE">
+			<Text>[NEWLINE][TAB]"God is on everyone's side... and in the last analysis, he is on the side with plenty of money and large armies."[NEWLINE][TAB][TAB] - Jean Anouilh[NEWLINE]</Text>
+		</Row>
+
+		<!-- Industrial Gate -->
+		<Row Tag="TXT_KEY_TECH_GATE_INDUSTRIAL">
+			<Text>Gateway to Industrial Era</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_INDUSTRIAL_HELP">
+			<Text>Unlocked by witnessing naval warfare OR trans-oceanic warfare. Your civilization must understand the strategic importance of controlling the seas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_INDUSTRIAL_PEDIA">
+			<Text>The Gateway to Industrial Era opens through naval warfare experience. Whether witnessing ship-to-ship combat or conflicts spanning multiple continents, your civilization gains the maritime knowledge necessary to drive industrial innovation and global commerce.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_INDUSTRIAL_QUOTE">
+			<Text>[NEWLINE][TAB]"He who commands the sea has command of everything."[NEWLINE][TAB][TAB] - Themistocles[NEWLINE]</Text>
+		</Row>
+
+		<!-- Modern Gate -->
+		<Row Tag="TXT_KEY_TECH_GATE_MODERN">
+			<Text>Gateway to Modern Era</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_MODERN_HELP">
+			<Text>Unlocked by witnessing warfare during the Industrial era. Your civilization must experience industrialized conflict to understand modern warfare.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_MODERN_PEDIA">
+			<Text>The Gateway to Modern Era requires witnessing the brutal efficiency of industrialized warfare. The mass mobilization and mechanized combat of this period drives your civilization toward the modern military-industrial complex.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_MODERN_QUOTE">
+			<Text>[NEWLINE][TAB]"The great questions of the day will not be settled by speeches and majority decisions, but by iron and blood."[NEWLINE][TAB][TAB] - Otto von Bismarck[NEWLINE]</Text>
+		</Row>
+
+		<!-- Atomic Gate -->
+		<Row Tag="TXT_KEY_TECH_GATE_ATOMIC">
+			<Text>Gateway to Atomic Era</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_ATOMIC_HELP">
+			<Text>Unlocked by witnessing air combat OR armored tank warfare. Your civilization must experience mechanized, three-dimensional warfare.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_ATOMIC_PEDIA">
+			<Text>The Gateway to Atomic Era opens through exposure to either aerial combat or armored tank warfare. These revolutionary military technologies demonstrate the power of mechanization and drive your civilization toward the atomic age.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_ATOMIC_QUOTE">
+			<Text>[NEWLINE][TAB]"The atom bomb was no 'great decision.' It was merely another powerful weapon in the arsenal of righteousness."[NEWLINE][TAB][TAB] - Harry S. Truman[NEWLINE]</Text>
+		</Row>
+
+		<!-- Information Gate -->
+		<Row Tag="TXT_KEY_TECH_GATE_INFORMATION">
+			<Text>Gateway to Information Era</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_INFORMATION_HELP">
+			<Text>Unlocked when ANY civilization detonates a nuclear weapon. The horror of atomic warfare drives all civilizations toward the Information age.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_INFORMATION_PEDIA">
+			<Text>The Gateway to Information Era is unlocked globally when any civilization uses nuclear weapons. The existential threat posed by atomic warfare drives all of humanity to seek new technologies and communication methods to prevent mutual destruction.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GATE_INFORMATION_QUOTE">
+			<Text>[NEWLINE][TAB]"I know not with what weapons World War III will be fought, but World War IV will be fought with sticks and stones."[NEWLINE][TAB][TAB] - Albert Einstein[NEWLINE]</Text>
+		</Row>
+	</Language_en_US>
+
+</GameData>
